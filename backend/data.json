@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Saikat Bhakta",
+      "email": "bhaktasaikat99@gmail.com",
+      "password": "Saikat@4321"
+    }
+  ],
+  "expenses": []
+}

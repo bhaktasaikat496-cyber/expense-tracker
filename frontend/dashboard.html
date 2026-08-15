@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Expense Tracker - Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="dashboard.css"
+    >
+</head>
+
+<body>
+
+    <header>
+
+        <div>
+            <h1>Expense Tracker</h1>
+
+            <p id="welcome">
+                Welcome
+            </p>
+        </div>
+
+        <button id="logout">
+            Logout
+        </button>
+
+    </header>
+
+    <main>
+
+        <section class="total-box">
+
+            <h2>Total Expenses</h2>
+
+            <p id="total">
+                ₹0
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Add Expense</h2>
+
+            <form id="expenseForm">
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Expense name"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Amount"
+                    min="1"
+                    required
+                >
+
+                <select id="category" required>
+
+                    <option value="">
+                        Select Category
+                    </option>
+
+                    <option value="Food">
+                        Food
+                    </option>
+
+                    <option value="Travel">
+                        Travel
+                    </option>
+
+                    <option value="Shopping">
+                        Shopping
+                    </option>
+
+                    <option value="Bills">
+                        Bills
+                    </option>
+
+                    <option value="Education">
+                        Education
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+                <input
+                    type="date"
+                    id="date"
+                    required
+                >
+
+                <button type="submit">
+                    Add Expense
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </section>
+
+        <section>
+
+            <h2>My Expenses</h2>
+
+            <div id="expenseList">
+                <p>No expenses yet.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>
